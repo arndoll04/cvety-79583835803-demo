@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Цветолюб.рф – цветы на улице Космонавтов, Люберцы</title>
+<meta name="description" content="Магазин цветов в Люберцах, улица Космонавтов, 15А, цокольный этаж. Букеты, корзины, комнатные растения, доставка. Ежедневно с 8:00 до 21:00.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Цветолюб.рф: цветы этажом ниже улицы Космонавтов">
+<meta property="og:image" content="assets/gerbery.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%235b2a9d' d='M0 4h11v8h10v8h11v12H0z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Philosopher:wght@400;700&family=Source+Sans+3:wght@400..700&display=swap">
+<style>
+:root { --v-canvas: #ffd640; --v-surface: #efe8fa; --v-ink: #2b1450; --v-ink-soft: #57407c; --v-accent: #5b2a9d; --v-accent-ink: #ffffff; --v-font-display: "Philosopher", Georgia, serif; --v-font-text: "Source Sans 3", "Segoe UI", sans-serif; --gut: clamp(18px, 4vw, 60px); }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--v-canvas); color: var(--v-ink); font: 400 1.16rem/1.5 var(--v-font-text); }
+img { display: block; width: 100%; height: auto; }
+h1, h2, p, figure, blockquote, dl, dd { margin: 0; }
+h1, h2 { font-family: var(--v-font-display); font-weight: 700; text-wrap: balance; }
+h1 { font-size: clamp(2.6rem, 5vw, 5rem); line-height: 1; }
+h2 { font-size: clamp(2.1rem, 4vw, 3.7rem); line-height: 1.05; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--v-ink); outline-offset: 4px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 12px 28px; background: var(--v-accent); color: var(--v-accent-ink); font-weight: 700; text-decoration: none; }
+.btn.ghost { background: transparent; color: inherit; box-shadow: inset 0 0 0 2px currentColor; }
+.acts { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* первый экран: лестница в цоколь, каждая ступенька – кнопка */
+.hero { position: relative; height: 100svh; min-height: 740px; max-height: 1100px; overflow: hidden; }
+.logo { position: absolute; z-index: 2; left: var(--gut); top: 24px; font: 700 1.7rem/1 var(--v-font-display); text-decoration: none; }
+.say { position: absolute; z-index: 2; left: 50.5%; right: var(--gut); top: 28px; display: grid; gap: 18px; }
+.say p { max-width: 33em; }
+.steps { position: absolute; inset: 0; display: flex; align-items: flex-end; }
+.step { all: unset; box-sizing: border-box; cursor: pointer; position: relative; flex: 1 1 0; min-width: 0; height: var(--h); display: grid; grid-template-rows: auto minmax(0, 1fr); background: var(--v-ink); color: #fff; transition: flex-grow .5s cubic-bezier(.3, .8, .3, 1); }
+.step b { display: flex; align-items: center; min-height: 58px; padding: 8px 16px; font-weight: 600; line-height: 1.2; }
+.step img { height: 100%; min-height: 0; object-fit: cover; object-position: var(--p, 50% 50%); }
+.step[aria-pressed=true] { flex-grow: 1.9; } .step[aria-pressed=true] b { background: var(--v-accent); }
+.step:focus-visible { outline: 4px solid #fff; outline-offset: -8px; }
+
+.home { background: var(--v-ink); color: #fff; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
+.home > img { height: 100%; max-height: 860px; object-fit: cover; object-position: 50% 30%; }
+.home > div { padding: clamp(56px, 7vw, 110px) var(--gut) clamp(56px, 7vw, 110px) clamp(28px, 5vw, 84px); display: grid; gap: 34px; align-content: center; }
+.home blockquote { font: 400 clamp(1.35rem, 2vw, 1.8rem)/1.35 var(--v-font-display); max-width: 27em; }
+.home figcaption { margin-top: 8px; color: #cbb8ea; } .home h2 { color: var(--v-canvas); }
+
+.bunch { padding: clamp(64px, 8vw, 120px) var(--gut); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(28px, 3.4vw, 52px) clamp(14px, 1.8vw, 28px); }
+.bunch .head { grid-column: 1 / 6; display: grid; gap: 18px; align-content: end; justify-items: start; }
+.bunch figure { display: grid; gap: 10px; align-content: start; } .bunch figure img { object-fit: cover; }
+.bunch .w { grid-column: 6 / 13; } .bunch .w img { aspect-ratio: 4 / 3; }
+.bunch .n { grid-column: span 4; } .bunch .n img { aspect-ratio: 1 / 1; }
+
+.more { background: var(--v-surface); padding: clamp(64px, 8vw, 120px) var(--gut); display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 28px clamp(24px, 4vw, 64px); }
+.more .head { grid-column: 1 / -1; display: grid; gap: 14px; } .more .head p { max-width: 38em; color: var(--v-ink-soft); }
+.more img { height: 100%; object-fit: cover; }
+
+.says { padding: clamp(64px, 8vw, 120px) var(--gut); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px clamp(24px, 4vw, 64px); }
+.says .head { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px 40px; }
+.says blockquote { font-size: 1.22rem; } .says figcaption { margin-top: 12px; font-weight: 600; }
+
+.come { background: var(--v-accent); color: #fff; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+.come > div { padding: clamp(56px, 7vw, 104px) clamp(28px, 5vw, 84px) clamp(56px, 7vw, 104px) var(--gut); display: grid; gap: 30px; align-content: center; }
+.come > img { height: 100%; min-height: 540px; object-fit: cover; }
+.come dl { display: grid; gap: 14px; } .come dt { color: #dccff3; } .come dd { font-size: 1.3rem; font-weight: 600; }
+.come .btn:not(.ghost) { background: var(--v-canvas); color: var(--v-ink); } .come :focus-visible { outline-color: #fff; }
+footer { padding: 24px var(--gut); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; }
+.dock { display: none; }
+
+@media (max-width: 860px) {
+  .hero { height: auto; min-height: 0; max-height: none; overflow: visible; }
+  .logo, .say, .steps { position: static; }
+  .logo { display: block; padding: 20px var(--gut) 0; } .say { padding: 22px var(--gut) 28px; gap: 16px; } .say .acts { display: none; }
+  .steps { display: grid; }
+  .step { height: 86px; margin-left: var(--m); grid-template-columns: minmax(0, 1fr) 104px; grid-template-rows: 86px; transition: none; }
+  .step img { height: 86px; }
+  .step[aria-pressed=true] { height: auto; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto; } .step[aria-pressed=true] img { height: 250px; }
+  .home, .more, .says, .come { grid-template-columns: minmax(0, 1fr); }
+  .home > img { max-height: none; aspect-ratio: 1 / 1.1; } .home > div { padding: 48px var(--gut) 60px; }
+  .bunch { grid-template-columns: repeat(2, minmax(0, 1fr)); } .bunch .head, .bunch .w { grid-column: 1 / -1; } .bunch .n { grid-column: span 1; } .bunch .n:last-child { grid-column: 1 / -1; } .bunch .n:last-child img { aspect-ratio: 4 / 3; }
+  .more img { height: auto; aspect-ratio: 4 / 3; }
+  .come > div { padding: 52px var(--gut) 44px; } .come > img { min-height: 0; aspect-ratio: 4 / 3; }
+  footer { padding-bottom: 104px; }
+  .dock { position: fixed; z-index: 5; left: 0; right: 0; bottom: 0; display: grid; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: var(--v-canvas); }
+}
+@media (min-width: 861px) and (max-height: 800px) { h1 { font-size: 3.9vw; } .say { top: 20px; gap: 12px; } .say .btn { min-height: 50px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <a class="logo" href="#top">Цветолюб.рф</a>
+  <div class="say">
+    <h1>Цветы этажом ниже улицы Космонавтов</h1>
+    <p data-say aria-live="polite">Магазин в цоколе дома 15А. Пройдите по ступенькам и посмотрите, что внизу.</p>
+    <div class="acts"><a class="btn" href="tel:+74954800882">Позвонить: +7 (495) 480-08-82</a></div>
+  </div>
+  <div class="steps" role="group" aria-label="Что есть в магазине">
+    <button class="step" type="button" aria-pressed="false" style="--h:88%;--m:0;--p:62% 60%" data-t="Зал со срезкой: розы, хризантемы, герберы и тюльпаны стоят в вазах, выбирать можно по одному цветку."><b>Зал со срезкой</b><img src="assets/srezka.webp" alt="Зал магазина: вазы с розами, хризантемами и герберами" width="1000" height="827"></button>
+    <button class="step" type="button" aria-pressed="false" style="--h:72%;--m:4vw" data-t="Стол флориста: здесь собирают букеты. На снимке герберы с хризантемами и статицей."><b>Стол флориста</b><img src="assets/gerbery.webp" alt="Букет из оранжевых и бордовых гербер с жёлтыми хризантемами" width="1000" height="889"></button>
+    <button class="step" type="button" aria-pressed="false" style="--h:51%;--m:8vw" data-t="Букеты из маленьких мягких игрушек – подарок, который не вянет."><b>Букеты из игрушек</b><img src="assets/igrushki.webp" alt="Букеты из маленьких мягких игрушек" width="852" height="1000"></button>
+    <button class="step" type="button" aria-pressed="false" style="--h:43%;--m:12vw" data-t="Растения: композиции в кашпо и цветы в горшках для дома."><b>Растения</b><img src="assets/rasteniya.webp" alt="Комнатные растения в каменном кашпо" width="1000" height="1000"></button>
+    <button class="step" type="button" aria-pressed="true" style="--h:35%;--m:16vw;--p:70% 62%" data-t="На нижней ступеньке – пекинес в кресле за прилавком."><b>Пекинес</b><img src="assets/dog.webp" alt="Рыжий пекинес сидит на газете в кресле за прилавком" width="1000" height="905"></button>
+  </div>
+</header>
+
+<main>
+  <section class="home">
+    <img src="assets/prilavok.webp" alt="Композиция с фиолетовой орхидеей на прилавке, за ней в кресле сидит пекинес" loading="lazy" width="750" height="1000">
+    <div>
+      <h2>Кошки и попугайчики тоже дома</h2>
+      <figure><blockquote>«Приветливый персонал, помещение чистенькое и красиво задекорировано. А также тут проживают попугайчики и ласковые кошечки, видно, что за ними хорошо ухаживают»</blockquote><figcaption>Никита Клевков, 27 ноября</figcaption></figure>
+      <figure><blockquote>«Хороший ассортимент, все цветы свежие. И хорошая добрая кошка живёт в магазине )))»</blockquote><figcaption>Егор Прокудин, 25 ноября 2025</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="bunch">
+    <div class="head"><h2>От букета до корзины роз</h2><p>Всё это собрали в магазине. Позвоните, скажите повод и бюджет, и флорист подскажет, что подойдёт.</p><a class="btn" href="tel:+74954800882">Позвонить в магазин</a></div>
+    <figure class="w"><img src="assets/korzina.webp" alt="Огромная корзина красных роз" loading="lazy" width="1000" height="746"><figcaption>Корзина красных роз</figcaption></figure>
+    <figure class="n"><img src="assets/vanda.webp" alt="Букет с фиолетовой орхидеей ванда и белыми хризантемами" loading="lazy" width="1000" height="898"><figcaption>Орхидея ванда и хризантемы</figcaption></figure>
+    <figure class="n"><img src="assets/sin.webp" alt="Букет с розовыми розами и синими орхидеями" loading="lazy" width="1000" height="861"><figcaption>Розы и синие орхидеи</figcaption></figure>
+    <figure class="n"><img src="assets/babochki.webp" alt="Композиция с розовой хризантемой, розами и бабочками" loading="lazy" width="1000" height="826"><figcaption>Хризантема, розы и бабочки</figcaption></figure>
+  </section>
+
+  <section class="more">
+    <div class="head"><h2>На полках не&nbsp;только срезка</h2><p>Сухоцветы, композиции в коробках, мягкие игрушки, поздравительные открытки. Для свадьбы магазин берётся за флористику.</p></div>
+    <img src="assets/suhocvety.webp" alt="Сухоцветы и подарочные композиции в коробках" loading="lazy" width="1000" height="720">
+    <img src="assets/korobka.webp" alt="Круглая фиолетовая коробка с белыми и фиолетовыми розами" loading="lazy" width="1000" height="960">
+  </section>
+
+  <section class="says">
+    <div class="head"><h2>4,9 на Яндекс Картах</h2><p>111 оценок и 57 отзывов. <a href="https://yandex.ru/maps/org/tsvetolyub_rf/79583835803/reviews/" target="_blank" rel="noopener">Читать все</a></p></div>
+    <figure><blockquote>«Мне понравилось. 2 раза покупал здесь, цветы стояли хорошо. Собрали букеты под бюджет, при этом красиво.»</blockquote><figcaption>Евгений, 18 апреля</figcaption></figure>
+    <figure><blockquote>«Мне очень нравится этот магазин. Всегда свежие цветы, большой выбор. Приветливая хозяйка( всегда поможет и подскажет) . Уже не первый год, за цветами, только туда»</blockquote><figcaption>Ирина Бабанкова, 8 февраля</figcaption></figure>
+    <figure><blockquote>«Отличное обслуживание! Цветы свежие. Помогут,подскажут и сделают прекрасный букет. Спасибо! 10 звёзд!»</blockquote><figcaption>Alexandr An, 28 апреля</figcaption></figure>
+  </section>
+
+  <section class="come">
+    <div><h2>Спускайтесь с 8 до 21</h2>
+      <dl><div><dt>Адрес</dt><dd>Люберцы, улица Космонавтов, 15А, цокольный этаж</dd></div><div><dt>Часы работы</dt><dd>Ежедневно, 8:00–21:00</dd></div><div><dt>Телефон</dt><dd><a href="tel:+74954800882">+7 (495) 480-08-82</a></dd></div><div><dt>Доставка</dt><dd>Есть, условия подскажут по телефону</dd></div></dl>
+      <div class="acts"><a class="btn" href="tel:+74954800882">Позвонить</a><a class="btn ghost" href="https://yandex.ru/maps/org/tsvetolyub_rf/79583835803/" target="_blank" rel="noopener">Построить маршрут</a></div></div>
+    <img src="assets/srezka.webp" alt="Вазы со свежей срезкой в зале магазина" loading="lazy" width="1000" height="827">
+  </section>
+</main>
+<footer><span>Цветолюб.рф, Люберцы</span><span>Цветы, растения, подарки</span></footer>
+<nav class="dock" aria-label="Быстрая связь"><a class="btn" href="tel:+74954800882">Позвонить в магазин</a></nav>
+<script>
+(function () {
+  var s = [].slice.call(document.querySelectorAll('.step')), say = document.querySelector('[data-say]');
+  function go(i) { s.forEach(function (b, k) { b.setAttribute('aria-pressed', String(k === i)); }); say.textContent = s[i].dataset.t; }
+  if (matchMedia('(max-width: 860px)').matches) s.forEach(function (b, k) { b.setAttribute('aria-pressed', String(k === 1)); });
+  s.forEach(function (b, i) {
+    b.addEventListener('click', function () { go(i); });
+    b.addEventListener('keydown', function (e) {
+      var d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key]; if (!d || !s[i + d]) return;
+      e.preventDefault(); go(i + d); s[i + d].focus();
+    });
+  });
+})();
+</script>
+</body>
+</html>
